@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Nepal | Your Adventure Begins</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#home" class="logo">Explore <span>Nepal</span></a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#story">Our Story</a>
+        <a href="#planner">Plan a Trip</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow">WELCOME TO THE LAND OF THE HIMALAYAS</p>
+        <h1>Discover the Beauty<br>of <span>Nepal</span></h1>
+        <p>From peaceful lakes to breathtaking mountains, discover unforgettable places and experiences.</p>
+        <a href="#destinations" class="primary-btn">Explore Nepal</a>
+    </div>
+</section>
+
+<!-- DESTINATIONS SECTION -->
+
+<section class="section" id="destinations">
+
+    <div class="section-heading">
+        <p class="eyebrow">PLACES TO DISCOVER</p>
+        <h2>Explore Our Destinations</h2>
+        <p>Hover over a photo to see another view. Click a photo to open its gallery.</p>
+    </div>
+
+    <div class="destination-grid">
+
+        <!-- POKHARA -->
+
+        <article class="destination-card">
+
+            <button class="photo-viewer" type="button"
+                data-gallery="pokhara"
+                aria-label="Open Pokhara photo gallery">
+
+                <img class="photo-first"
+                    src="images/pokhara.jpg"
+                    alt="Pokhara">
+
+                <img class="photo-second"
+                    src="images/gallery-pokhara.jpg"
+                    alt="Another view of Pokhara">
+
+                <span class="view-photo">View Gallery</span>
+            </button>
+
+            <div class="card-content">
+                <h3>Pokhara</h3>
+                <p>A peaceful city surrounded by lakes and beautiful mountain views.</p>
+                <button class="outline-btn destination-info" data-place="pokhara">
+                    Discover More
+                </button>
+            </div>
+
+        </article>
+
+        <!-- KATHMANDU -->
+
+        <article class="destination-card">
+
+            <button class="photo-viewer" type="button"
+                data-gallery="kathmandu"
+                aria-label="Open Kathmandu photo gallery">
+
+                <img class="photo-first"
+                    src="images/kathmandu.jpg"
+                    alt="Kathmandu">
+
+                <img class="photo-second"
+                    src="images/gallery-kathmandu.jpg"
+                    alt="Another view of Kathmandu">
+
+                <span class="view-photo">View Gallery</span>
+            </button>
+
+            <div class="card-content">
+                <h3>Kathmandu</h3>
+                <p>Explore Nepal's culture, temples, heritage and historic streets.</p>
+                <button class="outline-btn destination-info" data-place="kathmandu">
+                    Discover More
+                </button>
+            </div>
+
+        </article>
+
+        <!-- EVEREST -->
+
+        <article class="destination-card">
+
+            <button class="photo-viewer" type="button"
+                data-gallery="everest"
+                aria-label="Open Everest photo gallery">
+
+                <img class="photo-first"
+                    src="images/everest.jpg"
+                    alt="Everest">
+
+                <img class="photo-second"
+                    src="images/gallery-everest.jpg"
+                    alt="Another view of Everest">
+
+                <span class="view-photo">View Gallery</span>
+            </button>
+
+            <div class="card-content">
+                <h3>Everest</h3>
+                <p>Experience the breathtaking scenery of the world's highest mountain region.</p>
+                <button class="outline-btn destination-info" data-place="everest">
+                    Discover More
+                </button>
+            </div>
+
+        </article>
+
+        <!-- BANDIPUR -->
+
+        <article class="destination-card">
+
+            <button class="photo-viewer" type="button"
+                data-gallery="bandipur"
+                aria-label="Open Bandipur photo gallery">
+
+                <img class="photo-first"
+                    src="images/bandipur.jpg"
+                    alt="Bandipur">
+
+                <img class="photo-second"
+                    src="images/gallery-bandipur.jpg"
+                    alt="Another view of Bandipur">
+
+                <span class="view-photo">View Gallery</span>
+            </button>
+
+            <div class="card-content">
+                <h3>Bandipur</h3>
+                <p>Discover a charming hilltop town filled with traditional beauty.</p>
+                <button class="outline-btn destination-info" data-place="bandipur">
+                    Discover More
+                </button>
+            </div>
+
+        </article>
+
+        <!-- CHITWAN -->
+
+        <article class="destination-card">
+
+            <button class="photo-viewer" type="button"
+                data-gallery="chitwan"
+                aria-label="Open Chitwan photo gallery">
+
+                <img class="photo-first"
+                    src="images/chitwan.jpg"
+                    alt="Chitwan">
+
+                <img class="photo-second"
+                    src="images/gallery-chitwan.jpg"
+                    alt="Another view of Chitwan">
+
+                <span class="view-photo">View Gallery</span>
+            </button>
+
+            <div class="card-content">
+                <h3>Chitwan</h3>
+                <p>Discover wildlife, lush forests and the natural beauty of the Terai.</p>
+                <button class="outline-btn destination-info" data-place="chitwan">
+                    Discover More
+                </button>
+            </div>
+
+        </article>
+
+    </div>
+</section>
+
+<!-- OUR STORY -->
+
+<section class="story-section" id="story">
+
+    <div class="story-image">
+        <img src="images/village.jpg" alt="Beautiful Nepal village">
+    </div>
+
+    <div class="story-content">
+        <p class="eyebrow">A LITTLE ABOUT NEPAL</p>
+        <h2>A Journey Filled With Beauty and Culture</h2>
+
+        <p>
+            Nepal is a land of beautiful landscapes, welcoming people,
+            rich traditions and unforgettable adventures.
+        </p>
+
+        <p>
+            Whether you love peaceful nature, cultural discoveries or
+            exciting journeys, there is something special waiting for you here.
+        </p>
+
+        <a href="#planner" class="primary-btn">Plan Your Journey</a>
+    </div>
+
+</section>
+
+<!-- TRIP PLANNER -->
+
+<section class="planner-section" id="planner">
+
+    <div class="section-heading">
+        <p class="eyebrow">YOUR JOURNEY STARTS HERE</p>
+        <h2>Plan Your Nepal Adventure</h2>
+        <p>Create a trip that matches your interests and budget.</p>
+    </div>
+
+    <div class="planner-container">
+
+        <form id="tripForm">
+
+            <div class="form-group">
+                <label for="visitorName">Your Name</label>
+                <input type="text" id="visitorName"
+                    placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="visitorEmail">Email Address</label>
+                <input type="email" id="visitorEmail"
+                    placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label>Choose Your Destinations</label>
+
+                <div class="multi-dropdown" id="multiDropdown">
+
+                    <button type="button" class="dropdown-toggle"
+                        id="dropdownToggle"
+                        aria-expanded="false"
+                        aria-controls="dropdownOptions">
+
+                        <span id="dropdownLabel">Select your destinations</span>
+                        <span class="dropdown-arrow">⌄</span>
+
+                    </button>
+
+                    <div class="dropdown-options" id="dropdownOptions" hidden>
+
+                        <p class="dropdown-category">DESTINATIONS</p>
+
+                        <label class="dropdown-option">
+                            <input type="checkbox" name="tripChoice" value="Pokhara">
+                            <span>Pokhara</span>
+                        </label>
+
+                        <label class="dropdown-option">
+                            <input type="checkbox" name="tripChoice" value="Kathmandu">
+                            <span>Kathmandu</span>
+                        </label>
+
+                        <label class="dropdown-option">
+                            <input type="checkbox" name="tripChoice" value="Everest">
+                            <span>Everest</span>
+                        </label>
+
+                        <label class="dropdown-option">
+                            <input type="checkbox" name="tripChoice" value="Bandipur">
+                            <span>Bandipur</span>
+                        </label>
+
+                        <label class="dropdown-option">
+                            <input type="checkbox" name="tripChoice" value="Chitwan">
+                            <span>Chitwan</span>
+                        </label>
+
+                    </div>
+                </div>
+
+                <p class="input-hint">You can select more than one destination.</p>
+                <div id="selectedChoices" class="selected-choices"></div>
+            </div>
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="startDate">Travel Start Date</label>
+                    <input type="date" id="startDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="endDate">Travel End Date</label>
+                    <input type="date" id="endDate" required>
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="travellers">Number of Travellers</label>
+                <input type="text" id="travellers"
+                    inputmode="numeric"
+                    pattern="[0-9]+"
+                    placeholder="e.g. 2" required>
+            </div>
+
+            <div class="form-group">
+                <label for="accommodation">Accommodation</label>
+                <select id="accommodation">
+                    <option value="budget">Budget Stay</option>
+                    <option value="standard" selected>Standard Hotel</option>
+                    <option value="luxury">Luxury Hotel</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="food">Food Preference</label>
+                <select id="food">
+                    <option value="local">Local Food</option>
+                    <option value="normal" selected>Normal Dining</option>
+                    <option value="premium">Premium Dining</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="transport">Transportation</label>
+                <select id="transport">
+                    <option value="public">Public Transport</option>
+                    <option value="private" selected>Private Vehicle</option>
+                    <option value="premium">Premium Transport</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="notes">Anything Else You'd Like Us to Know?</label>
+                <textarea id="notes" rows="4"
+                    placeholder="Tell us about your travel preferences..."></textarea>
+            </div>
+
+            <button type="submit" class="primary-btn full-btn">
+                Create My Trip Summary
+            </button>
+
+        </form>
+
+        <!-- TRIP SUMMARY -->
+
+        <div class="summary-card" id="tripSummary" hidden>
+
+            <p class="eyebrow">YOUR PERSONAL TRAVEL PLAN</p>
+            <h2>Your Nepal Adventure</h2>
+
+            <div id="summaryDetails"></div>
+
+            <div class="total-cost">
+                <span>Estimated Total</span>
+                <strong id="totalCost">NPR 0</strong>
+            </div>
+
+            <p class="estimate-note">
+                This is an example estimate for planning purposes.
+                Actual travel prices may vary.
+            </p>
+
+            <div class="summary-buttons">
+
+                <button type="button" class="primary-btn" id="printSummary">
+                    Print / Save as PDF
+                </button>
+
+                <button type="button" class="outline-btn" id="editPlan">
+                    Edit My Plan
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PHOTO GALLERY MODAL -->
+
+<div class="modal" id="galleryModal" aria-hidden="true">
+
+    <div class="modal-content gallery-modal-content"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="galleryTitle">
+
+        <button class="modal-close" type="button"
+            aria-label="Close gallery">&times;</button>
+
+        <p class="eyebrow">EXPLORE THE BEAUTY</p>
+
+        <h2 id="galleryTitle">Photo Gallery</h2>
+
+        <div class="gallery-slider">
+
+            <button type="button" id="previousPhoto"
+                class="gallery-arrow"
+                aria-label="Previous photo">
+                &#10094;
+            </button>
+
+            <img id="largeGalleryPhoto"
+                src=""
+                alt="Destination photo">
+
+            <button type="button" id="nextPhoto"
+                class="gallery-arrow"
+                aria-label="Next photo">
+                &#10095;
+            </button>
+
+        </div>
+
+        <p id="galleryCounter" class="gallery-counter"></p>
+
+    </div>
+
+</div>
+
+<!-- DESTINATION INFORMATION MODAL -->
+
+<div class="modal" id="destinationModal" aria-hidden="true">
+
+    <div class="modal-content"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="destinationTitle">
+
+        <button class="modal-close" type="button"
+            aria-label="Close">&times;</button>
+
+        <p class="eyebrow">DISCOVER NEPAL</p>
+
+        <h2 id="destinationTitle"></h2>
+
+        <p id="destinationDescription"></p>
+
+        <h3>Popular Places</h3>
+        <ul id="destinationPlaces"></ul>
+
+        <h3>Things to Do</h3>
+        <p id="destinationActivities"></p>
+
+        <button type="button" class="primary-btn" id="planDestination">
+            Add to My Trip
+        </button>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <a href="#home" class="logo">Explore <span>Nepal</span></a>
+
+    <p>Discover beautiful places. Create unforgettable memories.</p>
+
+    <p class="copyright">© 2026 Explore Nepal. All rights reserved.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
