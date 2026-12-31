@@ -259,7 +259,7 @@ a {
 
     filter: grayscale(100%);
 
-    transition: filter 0.5s, transform 0.5s;
+    transition: filter 0.3s, transform 0.3s;
 }
 
 .photo-viewer .photo-first {
@@ -275,11 +275,11 @@ a {
 /* CHANGE PHOTO WHILE HOVERING */
 
 .photo-viewer:hover .photo-first {
-    animation: firstPhotoChange 4s infinite;
+    animation: firstPhotoChange 3s infinite;
 }
 
 .photo-viewer:hover .photo-second {
-    animation: secondPhotoChange 4s infinite;
+    animation: secondPhotoChange 3s infinite;
 }
 
 @keyframes firstPhotoChange {
@@ -928,18 +928,3 @@ a {
     }
 }
 
-/* REDUCE ANIMATION IF VISITOR PREFERS IT */
-
-@media (prefers-reduced-motion: reduce) {
-
-    html {
-        scroll-behavior: auto;
-    }
-
-    *,
-    *::before,
-    *::after {
-        animation-duration: 0.01ms !important;
-        transition-duration: 0.01ms !important;
-    }
-}

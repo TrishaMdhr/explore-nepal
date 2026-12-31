@@ -1,9 +1,5 @@
-// ------------------------------------
-// EXPLORE NEPAL - JAVASCRIPT
-// ------------------------------------
 
-
-// 1. MULTI-SELECT DROPDOWN
+//  MULTI-SELECT DROPDOWN
 
 const dropdownToggle = document.getElementById("dropdownToggle");
 const dropdownOptions = document.getElementById("dropdownOptions");
@@ -84,9 +80,7 @@ document.addEventListener("click", event => {
 });
 
 
-// ------------------------------------
-// 2. DESTINATION INFORMATION
-// ------------------------------------
+// DESTINATION INFORMATION
 
 const destinationData = {
 
@@ -181,10 +175,7 @@ const destinationData = {
 
 };
 
-
-// ------------------------------------
-// 3. MODAL FUNCTIONS
-// ------------------------------------
+//  MODAL FUNCTIONS
 
 const destinationModal =
     document.getElementById("destinationModal");
@@ -280,9 +271,7 @@ document.addEventListener("keydown", event => {
 });
 
 
-// ------------------------------------
-// 4. PHOTO GALLERY SLIDER
-// ------------------------------------
+// PHOTO GALLERY SLIDER
 
 // Image names from your images folder
 
@@ -423,10 +412,7 @@ document.getElementById("nextPhoto").addEventListener("click", () => {
 });
 
 
-// ------------------------------------
-// 5. DESTINATION INFORMATION MODAL
-// ------------------------------------
-
+// DESTINATION INFORMATION MODAL
 // Open destination information
 
 document.querySelectorAll(".destination-info").forEach(button => {
@@ -480,10 +466,7 @@ document.querySelectorAll(".destination-info").forEach(button => {
 
 });
 
-
-// ------------------------------------
-// 6. ADD DESTINATION TO TRIP PLANNER
-// ------------------------------------
+//  ADD DESTINATION TO TRIP PLANNER
 
 function selectTripChoice(choice) {
 
@@ -523,9 +506,7 @@ document.getElementById("planDestination").addEventListener("click", () => {
 });
 
 
-// ------------------------------------
 // 7. SET MINIMUM TRAVEL DATES
-// ------------------------------------
 
 const startDate = document.getElementById("startDate");
 
@@ -561,10 +542,7 @@ startDate.addEventListener("change", () => {
 
 });
 
-
-// ------------------------------------
-// 8. SAMPLE TRAVEL COSTS IN NPR
-// ------------------------------------
+// SAMPLE TRAVEL COSTS IN NPR
 
 const accommodationPrices = {
 
@@ -598,11 +576,7 @@ const transportPrices = {
 
 };
 
-
-// ------------------------------------
-// 9. CREATE TRIP SUMMARY
-// ------------------------------------
-
+//  CREATE TRIP SUMMARY
 const tripForm = document.getElementById("tripForm");
 
 const tripSummary = document.getElementById("tripSummary");
@@ -671,7 +645,6 @@ tripForm.addEventListener("submit", event => {
         return;
 
     }
-
 
     // Check travel dates
 
@@ -893,10 +866,7 @@ tripForm.addEventListener("submit", event => {
 
 });
 
-
-// ------------------------------------
-// 10. PRINT OR SAVE AS PDF
-// ------------------------------------
+//  PRINT OR SAVE AS PDF
 
 document.getElementById("printSummary").addEventListener("click", () => {
 
@@ -904,10 +874,7 @@ document.getElementById("printSummary").addEventListener("click", () => {
 
 });
 
-
-// ------------------------------------
-// 11. EDIT TRIP PLAN
-// ------------------------------------
+//  EDIT TRIP PLAN
 
 document.getElementById("editPlan").addEventListener("click", () => {
 
